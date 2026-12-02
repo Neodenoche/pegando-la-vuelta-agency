@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pegando La Vuelta — Viajes por Colombia, Bolivia y Perú</title><meta name="description" content="12 viajes diseñados por viajeros en Colombia, Bolivia y Perú: Guajira, Rincón del Mar, Salar de Uyuni, Cusco y Machu Picchu. Guías locales y grupos pequeños.">
+<title>Pegando La Vuelta — Viajes por Colombia, Bolivia y Perú</title><meta name="description" content="13 viajes diseñados por viajeros en Colombia, Bolivia y Perú: Guajira, Rincón del Mar, Salar de Uyuni, Cusco y Machu Picchu. Guías locales y grupos pequeños.">
 <link rel="canonical" href="https://viajespegandolavuelta.com/"><link rel="alternate" hreflang="es" href="https://viajespegandolavuelta.com/"><link rel="alternate" hreflang="en" href="https://viajespegandolavuelta.com/en/"><link rel="alternate" hreflang="fr" href="https://viajespegandolavuelta.com/fr/"><link rel="alternate" hreflang="pt" href="https://viajespegandolavuelta.com/pt/"><link rel="alternate" hreflang="x-default" href="https://viajespegandolavuelta.com/">
-<meta property="og:title" content="Pegando La Vuelta — Viajes por Colombia, Bolivia y Perú"><meta property="og:description" content="12 viajes diseñados por viajeros en Colombia, Bolivia y Perú: Guajira, Rincón del Mar, Salar de Uyuni, Cusco y Machu Picchu. Guías locales y grupos pequeños."><meta property="og:image" content="https://viajespegandolavuelta.com/assets/cusco-machupicchu.jpg">
+<meta property="og:title" content="Pegando La Vuelta — Viajes por Colombia, Bolivia y Perú"><meta property="og:description" content="13 viajes diseñados por viajeros en Colombia, Bolivia y Perú: Guajira, Rincón del Mar, Salar de Uyuni, Cusco y Machu Picchu. Guías locales y grupos pequeños."><meta property="og:image" content="https://viajespegandolavuelta.com/assets/cusco-machupicchu.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -16,6 +16,16 @@ h1,h2,h3,.serif{font-family:var(--font-d);font-weight:400;line-height:1.08;text-
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:14px}
 .dark .eyebrow,.hero .eyebrow{color:var(--ocre)}
 section{padding:96px 0}
+/* bar + proximo */
+.bar{background:var(--gold);color:#1b1608;text-align:center;font-size:.9rem;padding:10px 16px;position:relative;z-index:25}.bar a{font-weight:600;margin-left:10px;text-decoration:underline}
+header.top{top:40px!important}header.top.solid{top:0!important}
+.nx{padding:0}.nx-card{display:grid;grid-template-columns:1.1fr 1fr;border-radius:22px;overflow:hidden;background:var(--dark);color:var(--dark-ink);margin-top:-64px;position:relative;z-index:5;box-shadow:0 30px 70px rgba(0,0,0,.28)}
+.nx-img{min-height:420px;background:center/cover}.nx-body{padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.nx-body h2{font-size:clamp(2rem,3.6vw,2.9rem);font-weight:300}.nx-sub{font-family:var(--font-d);font-style:italic;color:var(--ocre);font-size:1.15rem}
+.nx-facts{display:flex;gap:10px;flex-wrap:wrap}.nx-facts span{border:1px solid rgba(242,237,227,.28);border-radius:999px;padding:6px 14px;font-size:.85rem}
+.nx-price{font-family:var(--font-d);font-size:2.2rem;line-height:1}.nx-price small{font-family:var(--font-b);font-size:.85rem;opacity:.7;margin-left:6px}.nx-pay{font-size:.88rem;opacity:.75}
+del{opacity:.55;font-size:.85em}
+@media(max-width:900px){.nx-card{grid-template-columns:1fr;margin-top:-40px}.nx-img{min-height:260px}.nx-body{padding:30px 24px}}
 /* header */
 header.top{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
 header.top.solid{position:fixed;background:rgba(22,33,30,.92);backdrop-filter:blur(10px)}
@@ -30,7 +40,7 @@ header.top.solid{position:fixed;background:rgba(22,33,30,.92);backdrop-filter:bl
 .lang{display:flex;gap:4px;font-family:var(--mono);font-size:11px;letter-spacing:.06em}.lang a{padding:4px 8px;border-radius:12px;opacity:.65}.lang a.on{background:rgba(255,255,255,.18);opacity:1}
 .burger{display:none;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
 /* hero */
-.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;padding:140px 0 56px;background:#16211E center/cover no-repeat}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;padding:140px 0 130px;background:#16211E center/cover no-repeat}
 .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,33,30,.55) 0%,rgba(22,33,30,.15) 40%,rgba(22,33,30,.85) 100%)}
 .hero .wrap{position:relative;width:100%}
 .hero h1{font-weight:300;font-size:clamp(2.8rem,7vw,5.6rem);letter-spacing:-.02em;max-width:900px}
@@ -110,6 +120,7 @@ footer .col a{display:block;opacity:.8;margin-bottom:8px;font-size:.95rem}
  .links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:rgba(22,33,30,.97);padding:22px 28px;gap:18px}.links.open{display:flex}.burger{display:block}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}.hero{min-height:88vh}}
 </style></head><body>
+<div class="bar">Próximo viaje grupal: Bolivia · Reflejo Ancestral, 10 días · mayo–junio 2027 <a href="viaje-bolivia-10d9n.html">Ver el viaje →</a></div>
 <header class="top" id="top"><div class="nav">
 <a href="index.html" class="logo">Pegando La Vuelta<small>Viajes hechos por viajeros</small></a>
 <nav class="links" id="links"><a href="index.html">Inicio</a><a href="viajes.html">Viajes</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a><a class="btn navbtn" href="https://wa.me/573228921253" target="_blank">Escríbenos</a></nav>
@@ -119,11 +130,12 @@ footer .col a{display:block;opacity:.8;margin-bottom:8px;font-size:.95rem}
 <div class="eyebrow">Colombia · Bolivia · Perú</div>
 <h1>Descubre el mundo<br><em>a tu manera</em></h1>
 <p class="lead">Viajes diseñados por viajeros, no por catálogos. Grupos pequeños, guías locales y rutas que van más allá de lo típico: del desierto de sal a Machu Picchu, de la selva al Caribe.</p>
-<div class="ctas"><a class="btn" href="viajes.html">Ver los 12 viajes</a><a class="btn ghost" href="https://wa.me/573228921253" target="_blank">Planear mi viaje →</a></div>
-<div class="chips"><span class="chip">Colombia · 6 viajes</span><span class="chip">Bolivia · 1 viaje</span><span class="chip">Perú · 5 viajes</span></div>
+<div class="ctas"><a class="btn" href="viajes.html">Ver los 13 viajes</a><a class="btn ghost" href="https://wa.me/573228921253" target="_blank">Planear mi viaje →</a></div>
+<div class="chips"><span class="chip">Colombia · 6 viajes</span><span class="chip">Bolivia · 2 viajes</span><span class="chip">Perú · 5 viajes</span></div>
 </div></section>
 
-<div class="wrap"><div class="stats"><div class="stat"><b>12</b><span>viajes diseñados</span></div><div class="stat"><b>3</b><span>países en el mapa</span></div><div class="stat"><b>10+</b><span>años de experiencia en turismo</span></div><div class="stat"><b>100%</b><span>guías locales</span></div></div></div>
+<section class="nx"><div class="wrap"><div class="nx-card"><div class="nx-img" style="background-image:url('assets/bolivia10-hero.jpg')"></div><div class="nx-body"><div class="eyebrow">Próximo viaje grupal</div><h2>Bolivia: Reflejo Ancestral</h2><div class="nx-sub">Del Lago Sagrado al mar de sal · Road trip de 10 días</div><p>La Paz, Copacabana, el Salar de Uyuni, las lagunas de colores y el Nevado Charquini, en 4x4 y con guías locales. Una salida grupal, con cupos limitados.</p><div class="nx-facts"><span>10 días · 9 noches</span><span>Salida mayo–junio 2027</span><span>Grupo con guías locales</span></div><div class="nx-price">USD 1.400<small>por persona</small></div><div class="nx-pay">Reserva con USD 250 · saldo en 5 cuotas de USD 230</div><div class="ctas"><a class="btn" href="viaje-bolivia-10d9n.html">Ver el viaje completo</a><a class="btn line" style="color:var(--dark-ink);border-color:rgba(242,237,227,.5)" href="https://wa.me/573228921253?text=Hola%21%20Quiero%20reservar%20mi%20lugar%20en%20Bolivia%3A%20Reflejo%20Ancestral%20%2810%20d%C3%ADas%2C%20mayo-junio%202027%29" target="_blank">Reservar mi lugar</a></div></div></div></div></section>
+<div class="wrap"><div class="stats"><div class="stat"><b>13</b><span>viajes diseñados</span></div><div class="stat"><b>3</b><span>países en el mapa</span></div><div class="stat"><b>10+</b><span>años de experiencia en turismo</span></div><div class="stat"><b>100%</b><span>guías locales</span></div></div></div>
 
 <section class="dark" id="ruta"><div class="wrap map-grid">
 <div><div class="eyebrow">La ruta</div><h2>Un mapa, tres países, una forma de viajar</h2><p>Cada punto del mapa es un viaje que armamos con gente del lugar. Elige un país y sigue la ruta hasta tu próxima parada.</p>
@@ -243,13 +255,20 @@ footer .col a{display:block;opacity:.8;margin-bottom:8px;font-size:.95rem}
   <path d="M599.3 420.5 L626.6 655.4" stroke="#C1592E" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round"/>
   <circle cx="626.6" cy="655.4" r="7.5" fill="#C1592E" stroke="#F3EAD0" stroke-width="1.8"/>
   <text x="640" y="649" class="route-dot-label">Cusco · Machu Picchu</text>
+
+  <path d="M599.3 420.5 L626.6 655.4" stroke="#C1592E" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round"/>
+  <circle cx="626.6" cy="655.4" r="7.5" fill="#C1592E" stroke="#F3EAD0" stroke-width="1.8"/>
+  <text x="640" y="649" class="route-dot-label">Cusco · Machu Picchu</text>
+
+  <circle cx="663" cy="706" r="8" fill="#D9A441" stroke="#F3EAD0" stroke-width="2"/><circle cx="663" cy="706" r="14" fill="none" stroke="#D9A441" stroke-width="1.5" opacity=".6"/>
+  <text x="678" y="712" class="route-dot-label">La Paz · Reflejo Ancestral</text>
 </svg></div>
 </div></section>
 
 <section id="viajes"><div class="wrap">
 <div class="head"><div class="eyebrow">Viajes destacados</div><h2>Elige tu próxima parada</h2></div>
-<div class="grid"><a class="card" href="viaje-guajira.html"><div class="img" style="background-image:url('assets/trip-guajira.webp')"></div><div class="body"><div class="meta">4 días · kitesurf</div><h3>Guajira: kitesurf, cultura y sol</h3><p>Dunas, mar turquesa y cultura wayuu en tres noches inolvidables al norte de Colombia.</p><div class="foot"><b>$1.640.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-rincon-del-mar.html"><div class="img" style="background-image:url('assets/trip-rincon-del-mar.webp')"></div><div class="body"><div class="meta">5 días · playa</div><h3>Rincón del Mar: escape caribeño</h3><p>Aguas turquesa, manglares y selva. Despertar con pescadores llegando con la pesca del día.</p><div class="foot"><b>$1.300.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-bolivia.html"><div class="img" style="background-image:url('assets/trip-bolivia.webp')"></div><div class="body"><div class="meta">7 días · desierto de sal</div><h3>Bolivia: donde la tierra toca el cielo</h3><p>La Paz, Copacabana, el Salar de Uyuni y las lagunas altiplánicas en una ruta de siete días.</p><div class="foot"><b>$1.500 USD</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-magico-6d5n.html"><div class="img" style="background-image:url('assets/cusco-machupicchu.jpg')"></div><div class="body"><div class="meta">6 días · Machu Picchu y aventura</div><h3>Cusco Mágico: el combo completo</h3><p>Machu Picchu, Valle Sagrado, Humantay, Montaña de 7 colores y Morada de los Dioses en cuatrimoto.</p><div class="foot"><b>US$ 675</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-cultural-4d3n.html"><div class="img" style="background-image:url('assets/cusco-vinicunca.jpg')"></div><div class="body"><div class="meta">4 días · cultura y montaña</div><h3>Cusco Cultural: Machu Picchu y Vinicunca</h3><p>City tour, Valle Sagrado, Machu Picchu y la Montaña de 7 colores en cuatro días.</p><div class="foot"><b>US$ 595</b><span>→</span></div></div></a><a class="card" href="viaje-pandora.html"><div class="img" style="background-image:url('assets/pandora-02.webp')"></div><div class="body"><div class="meta">Colombia · selva</div><h3>Pandora: selva y comunidad</h3><p>Una inmersión en la selva colombiana con guías locales y hospedaje comunitario.</p><div class="foot"><b></b><span>→</span></div></div></a></div>
-<div class="center"><a class="btn line" href="viajes.html">Ver los 12 viajes →</a></div>
+<div class="grid"><a class="card" href="viaje-guajira.html"><div class="img" style="background-image:url('assets/trip-guajira.webp')"></div><div class="body"><div class="meta">4 días · kitesurf</div><h3>Guajira: kitesurf, cultura y sol</h3><p>Dunas, mar turquesa y cultura wayuu en tres noches inolvidables al norte de Colombia.</p><div class="foot"><b>$1.640.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-rincon-del-mar.html"><div class="img" style="background-image:url('assets/trip-rincon-del-mar.webp')"></div><div class="body"><div class="meta">5 días · playa</div><h3>Rincón del Mar: escape caribeño</h3><p>Aguas turquesa, manglares y selva. Despertar con pescadores llegando con la pesca del día.</p><div class="foot"><b>$1.300.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-bolivia.html"><div class="img" style="background-image:url('assets/trip-bolivia.webp')"></div><div class="body"><div class="meta">7 días · desierto de sal</div><h3>Bolivia: donde la tierra toca el cielo</h3><p>La Paz, Copacabana, el Salar de Uyuni y las lagunas altiplánicas en una ruta de siete días.</p><div class="foot"><b><del>$1.500</del> $1.250 USD</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-magico-6d5n.html"><div class="img" style="background-image:url('assets/cusco-machupicchu.jpg')"></div><div class="body"><div class="meta">6 días · Machu Picchu y aventura</div><h3>Cusco Mágico: el combo completo</h3><p>Machu Picchu, Valle Sagrado, Humantay, Montaña de 7 colores y Morada de los Dioses en cuatrimoto.</p><div class="foot"><b>US$ 675</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-cultural-4d3n.html"><div class="img" style="background-image:url('assets/cusco-vinicunca.jpg')"></div><div class="body"><div class="meta">4 días · cultura y montaña</div><h3>Cusco Cultural: Machu Picchu y Vinicunca</h3><p>City tour, Valle Sagrado, Machu Picchu y la Montaña de 7 colores en cuatro días.</p><div class="foot"><b>US$ 595</b><span>→</span></div></div></a><a class="card" href="viaje-pandora.html"><div class="img" style="background-image:url('assets/pandora-02.webp')"></div><div class="body"><div class="meta">Colombia · selva</div><h3>Pandora: selva y comunidad</h3><p>Una inmersión en la selva colombiana con guías locales y hospedaje comunitario.</p><div class="foot"><b></b><span>→</span></div></div></a></div>
+<div class="center"><a class="btn line" href="viajes.html">Ver los 13 viajes →</a></div>
 </div></section>
 
 <section class="band peru"><div class="wrap peru-grid">

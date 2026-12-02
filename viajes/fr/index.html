@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pegando La Vuelta — Voyages en Colombie, Bolivie et Pérou</title><meta name="description" content="12 voyages conçus par des voyageurs en Colombie, Bolivie et Pérou : Guajira, Rincón del Mar, Salar d’Uyuni, Cusco et Machu Picchu. Guides locaux et petits groupes.">
+<title>Pegando La Vuelta — Voyages en Colombie, Bolivie et Pérou</title><meta name="description" content="13 voyages conçus par des voyageurs en Colombie, Bolivie et Pérou : Guajira, Rincón del Mar, Salar d’Uyuni, Cusco et Machu Picchu. Guides locaux et petits groupes.">
 <link rel="canonical" href="https://viajespegandolavuelta.com/fr/"><link rel="alternate" hreflang="es" href="https://viajespegandolavuelta.com/"><link rel="alternate" hreflang="en" href="https://viajespegandolavuelta.com/en/"><link rel="alternate" hreflang="fr" href="https://viajespegandolavuelta.com/fr/"><link rel="alternate" hreflang="pt" href="https://viajespegandolavuelta.com/pt/"><link rel="alternate" hreflang="x-default" href="https://viajespegandolavuelta.com/">
-<meta property="og:title" content="Pegando La Vuelta — Voyages en Colombie, Bolivie et Pérou"><meta property="og:description" content="12 voyages conçus par des voyageurs en Colombie, Bolivie et Pérou : Guajira, Rincón del Mar, Salar d’Uyuni, Cusco et Machu Picchu. Guides locaux et petits groupes."><meta property="og:image" content="https://viajespegandolavuelta.com/assets/cusco-machupicchu.jpg">
+<meta property="og:title" content="Pegando La Vuelta — Voyages en Colombie, Bolivie et Pérou"><meta property="og:description" content="13 voyages conçus par des voyageurs en Colombie, Bolivie et Pérou : Guajira, Rincón del Mar, Salar d’Uyuni, Cusco et Machu Picchu. Guides locaux et petits groupes."><meta property="og:image" content="https://viajespegandolavuelta.com/assets/cusco-machupicchu.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -16,6 +16,16 @@ h1,h2,h3,.serif{font-family:var(--font-d);font-weight:400;line-height:1.08;text-
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:14px}
 .dark .eyebrow,.hero .eyebrow{color:var(--ocre)}
 section{padding:96px 0}
+/* bar + proximo */
+.bar{background:var(--gold);color:#1b1608;text-align:center;font-size:.9rem;padding:10px 16px;position:relative;z-index:25}.bar a{font-weight:600;margin-left:10px;text-decoration:underline}
+header.top{top:40px!important}header.top.solid{top:0!important}
+.nx{padding:0}.nx-card{display:grid;grid-template-columns:1.1fr 1fr;border-radius:22px;overflow:hidden;background:var(--dark);color:var(--dark-ink);margin-top:-64px;position:relative;z-index:5;box-shadow:0 30px 70px rgba(0,0,0,.28)}
+.nx-img{min-height:420px;background:center/cover}.nx-body{padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.nx-body h2{font-size:clamp(2rem,3.6vw,2.9rem);font-weight:300}.nx-sub{font-family:var(--font-d);font-style:italic;color:var(--ocre);font-size:1.15rem}
+.nx-facts{display:flex;gap:10px;flex-wrap:wrap}.nx-facts span{border:1px solid rgba(242,237,227,.28);border-radius:999px;padding:6px 14px;font-size:.85rem}
+.nx-price{font-family:var(--font-d);font-size:2.2rem;line-height:1}.nx-price small{font-family:var(--font-b);font-size:.85rem;opacity:.7;margin-left:6px}.nx-pay{font-size:.88rem;opacity:.75}
+del{opacity:.55;font-size:.85em}
+@media(max-width:900px){.nx-card{grid-template-columns:1fr;margin-top:-40px}.nx-img{min-height:260px}.nx-body{padding:30px 24px}}
 /* header */
 header.top{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
 header.top.solid{position:fixed;background:rgba(22,33,30,.92);backdrop-filter:blur(10px)}
@@ -30,7 +40,7 @@ header.top.solid{position:fixed;background:rgba(22,33,30,.92);backdrop-filter:bl
 .lang{display:flex;gap:4px;font-family:var(--mono);font-size:11px;letter-spacing:.06em}.lang a{padding:4px 8px;border-radius:12px;opacity:.65}.lang a.on{background:rgba(255,255,255,.18);opacity:1}
 .burger{display:none;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
 /* hero */
-.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;padding:140px 0 56px;background:#16211E center/cover no-repeat}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;padding:140px 0 130px;background:#16211E center/cover no-repeat}
 .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,33,30,.55) 0%,rgba(22,33,30,.15) 40%,rgba(22,33,30,.85) 100%)}
 .hero .wrap{position:relative;width:100%}
 .hero h1{font-weight:300;font-size:clamp(2.8rem,7vw,5.6rem);letter-spacing:-.02em;max-width:900px}
@@ -110,20 +120,22 @@ footer .col a{display:block;opacity:.8;margin-bottom:8px;font-size:.95rem}
  .links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:rgba(22,33,30,.97);padding:22px 28px;gap:18px}.links.open{display:flex}.burger{display:block}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}.hero{min-height:88vh}}
 </style></head><body>
+<div class="bar">Prochain voyage de groupe : Bolivie · Reflet ancestral, 10 jours · mai–juin 2027 <a href="viaje-bolivia-10d9n.html">Voir le voyage →</a></div>
 <header class="top" id="top"><div class="nav">
 <a href="index.html" class="logo">Pegando La Vuelta<small>Viajes hechos por viajeros</small></a>
 <nav class="links" id="links"><a href="index.html">Accueil</a><a href="viajes.html">Voyages</a><a href="#nosotros">À propos</a><a href="#contacto">Contact</a><a class="btn navbtn" href="https://wa.me/573228921253" target="_blank">Écrivez-nous</a></nav>
-<div style="display:flex;align-items:center;gap:14px"><div class="lang"><a href="index.html" hreflang="es" class="">ES</a><a href="../en/index.html" hreflang="en" class="">EN</a><a href="index.html" hreflang="fr" class="on">FR</a><a href="../pt/index.html" hreflang="pt" class="">PT</a></div><button class="burger" id="burger" aria-label="menu">☰</button></div></div></header>
+<div style="display:flex;align-items:center;gap:14px"><div class="lang"><a href="../index.html" hreflang="es" class="">ES</a><a href="../en/index.html" hreflang="en" class="">EN</a><a href="index.html" hreflang="fr" class="on">FR</a><a href="../pt/index.html" hreflang="pt" class="">PT</a></div><button class="burger" id="burger" aria-label="menu">☰</button></div></div></header>
 
 <section class="hero" style="background-image:url('../assets/cusco-machupicchu.jpg')"><div class="wrap">
 <div class="eyebrow">Colombie · Bolivie · Pérou</div>
 <h1>Découvrez le monde<br><em>à votre façon</em></h1>
 <p class="lead">Des voyages conçus par des voyageurs, pas par des catalogues. Petits groupes, guides locaux et itinéraires hors des sentiers battus : du désert de sel au Machu Picchu, de la jungle aux Caraïbes.</p>
-<div class="ctas"><a class="btn" href="viajes.html">Voir les 12 voyages</a><a class="btn ghost" href="https://wa.me/573228921253" target="_blank">Planifier mon voyage →</a></div>
-<div class="chips"><span class="chip">Colombie · 6 voyages</span><span class="chip">Bolivie · 1 voyage</span><span class="chip">Pérou · 5 voyages</span></div>
+<div class="ctas"><a class="btn" href="viajes.html">Voir les 13 voyages</a><a class="btn ghost" href="https://wa.me/573228921253" target="_blank">Planifier mon voyage →</a></div>
+<div class="chips"><span class="chip">Colombie · 6 voyages</span><span class="chip">Bolivie · 2 voyages</span><span class="chip">Pérou · 5 voyages</span></div>
 </div></section>
 
-<div class="wrap"><div class="stats"><div class="stat"><b>12</b><span>voyages conçus</span></div><div class="stat"><b>3</b><span>pays sur la carte</span></div><div class="stat"><b>10+</b><span>ans d’expérience dans le tourisme</span></div><div class="stat"><b>100%</b><span>guides locaux</span></div></div></div>
+<section class="nx"><div class="wrap"><div class="nx-card"><div class="nx-img" style="background-image:url('../assets/bolivia10-hero.jpg')"></div><div class="nx-body"><div class="eyebrow">Prochain voyage de groupe</div><h2>Bolivie : Reflet ancestral</h2><div class="nx-sub">Du lac sacré à la mer de sel · Road trip de 10 jours</div><p>La Paz, Copacabana, le salar d’Uyuni, les lagunes colorées et le glacier Charquini, en 4x4 avec des guides locaux. Un départ de groupe, places limitées.</p><div class="nx-facts"><span>10 jours · 9 nuits</span><span>Départ mai–juin 2027</span><span>Groupe avec guides locaux</span></div><div class="nx-price">1 400 USD<small>par personne</small></div><div class="nx-pay">Réservez avec 250 USD · solde en 5 versements de 230 USD</div><div class="ctas"><a class="btn" href="viaje-bolivia-10d9n.html">Voir le voyage complet</a><a class="btn line" style="color:var(--dark-ink);border-color:rgba(242,237,227,.5)" href="https://wa.me/573228921253?text=Bonjour%20%21%20Je%20souhaite%20r%C3%A9server%20ma%20place%20pour%20Bolivie%20%3A%20Reflet%20ancestral%20%2810%20jours%2C%20mai-juin%202027%29" target="_blank">Réserver ma place</a></div></div></div></div></section>
+<div class="wrap"><div class="stats"><div class="stat"><b>13</b><span>voyages conçus</span></div><div class="stat"><b>3</b><span>pays sur la carte</span></div><div class="stat"><b>10+</b><span>ans d’expérience dans le tourisme</span></div><div class="stat"><b>100%</b><span>guides locaux</span></div></div></div>
 
 <section class="dark" id="ruta"><div class="wrap map-grid">
 <div><div class="eyebrow">L’itinéraire</div><h2>Une carte, trois pays, une façon de voyager</h2><p>Chaque point de la carte est un voyage que nous construisons avec des gens du lieu. Choisissez un pays et suivez la route jusqu’à votre prochaine étape.</p>
@@ -243,13 +255,20 @@ footer .col a{display:block;opacity:.8;margin-bottom:8px;font-size:.95rem}
   <path d="M599.3 420.5 L626.6 655.4" stroke="#C1592E" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round"/>
   <circle cx="626.6" cy="655.4" r="7.5" fill="#C1592E" stroke="#F3EAD0" stroke-width="1.8"/>
   <text x="640" y="649" class="route-dot-label">Cusco · Machu Picchu</text>
+
+  <path d="M599.3 420.5 L626.6 655.4" stroke="#C1592E" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round"/>
+  <circle cx="626.6" cy="655.4" r="7.5" fill="#C1592E" stroke="#F3EAD0" stroke-width="1.8"/>
+  <text x="640" y="649" class="route-dot-label">Cusco · Machu Picchu</text>
+
+  <circle cx="663" cy="706" r="8" fill="#D9A441" stroke="#F3EAD0" stroke-width="2"/><circle cx="663" cy="706" r="14" fill="none" stroke="#D9A441" stroke-width="1.5" opacity=".6"/>
+  <text x="678" y="712" class="route-dot-label">La Paz · Reflet ancestral</text>
 </svg></div>
 </div></section>
 
 <section id="viajes"><div class="wrap">
 <div class="head"><div class="eyebrow">Voyages à la une</div><h2>Choisissez votre prochaine étape</h2></div>
-<div class="grid"><a class="card" href="viaje-guajira.html"><div class="img" style="background-image:url('../assets/trip-guajira.webp')"></div><div class="body"><div class="meta">4 jours · kitesurf</div><h3>Guajira : kitesurf, culture et soleil</h3><p>Dunes, mer turquoise et culture wayuu pendant trois nuits inoubliables dans le nord de la Colombie.</p><div class="foot"><b>$1.640.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-rincon-del-mar.html"><div class="img" style="background-image:url('../assets/trip-rincon-del-mar.webp')"></div><div class="body"><div class="meta">5 jours · plage</div><h3>Rincón del Mar : évasion caribéenne</h3><p>Eaux turquoise, mangroves et jungle. Réveil avec les pêcheurs qui rentrent avec la pêche du jour.</p><div class="foot"><b>$1.300.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-bolivia.html"><div class="img" style="background-image:url('../assets/trip-bolivia.webp')"></div><div class="body"><div class="meta">7 jours · désert de sel</div><h3>Bolivie : là où la terre touche le ciel</h3><p>La Paz, Copacabana, le Salar d’Uyuni et les lagunes de l’altiplano en sept jours.</p><div class="foot"><b>$1.500 USD</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-magico-6d5n.html"><div class="img" style="background-image:url('../assets/cusco-machupicchu.jpg')"></div><div class="body"><div class="meta">6 jours · Machu Picchu et aventure</div><h3>Cusco Mágico : le combiné complet</h3><p>Machu Picchu, Vallée Sacrée, Humantay, Montagne aux 7 couleurs et Demeure des Dieux en quad.</p><div class="foot"><b>US$ 675</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-cultural-4d3n.html"><div class="img" style="background-image:url('../assets/cusco-vinicunca.jpg')"></div><div class="body"><div class="meta">4 jours · culture et montagne</div><h3>Cusco Cultural : Machu Picchu et Vinicunca</h3><p>Visite de la ville, Vallée Sacrée, Machu Picchu et Montagne aux 7 couleurs en quatre jours.</p><div class="foot"><b>US$ 595</b><span>→</span></div></div></a><a class="card" href="viaje-pandora.html"><div class="img" style="background-image:url('../assets/pandora-02.webp')"></div><div class="body"><div class="meta">Colombie · jungle</div><h3>Pandora : jungle et communauté</h3><p>Une immersion dans la jungle colombienne avec des guides locaux et un hébergement communautaire.</p><div class="foot"><b></b><span>→</span></div></div></a></div>
-<div class="center"><a class="btn line" href="viajes.html">Voir les 12 voyages →</a></div>
+<div class="grid"><a class="card" href="viaje-guajira.html"><div class="img" style="background-image:url('../assets/trip-guajira.webp')"></div><div class="body"><div class="meta">4 jours · kitesurf</div><h3>Guajira : kitesurf, culture et soleil</h3><p>Dunes, mer turquoise et culture wayuu pendant trois nuits inoubliables dans le nord de la Colombie.</p><div class="foot"><b>$1.640.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-rincon-del-mar.html"><div class="img" style="background-image:url('../assets/trip-rincon-del-mar.webp')"></div><div class="body"><div class="meta">5 jours · plage</div><h3>Rincón del Mar : évasion caribéenne</h3><p>Eaux turquoise, mangroves et jungle. Réveil avec les pêcheurs qui rentrent avec la pêche du jour.</p><div class="foot"><b>$1.300.000 COP</b><span>→</span></div></div></a><a class="card" href="viaje-bolivia.html"><div class="img" style="background-image:url('../assets/trip-bolivia.webp')"></div><div class="body"><div class="meta">7 jours · désert de sel</div><h3>Bolivie : là où la terre touche le ciel</h3><p>La Paz, Copacabana, le Salar d’Uyuni et les lagunes de l’altiplano en sept jours.</p><div class="foot"><b><del>$1.500</del> $1.250 USD</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-magico-6d5n.html"><div class="img" style="background-image:url('../assets/cusco-machupicchu.jpg')"></div><div class="body"><div class="meta">6 jours · Machu Picchu et aventure</div><h3>Cusco Mágico : le combiné complet</h3><p>Machu Picchu, Vallée Sacrée, Humantay, Montagne aux 7 couleurs et Demeure des Dieux en quad.</p><div class="foot"><b>US$ 675</b><span>→</span></div></div></a><a class="card" href="viaje-cusco-cultural-4d3n.html"><div class="img" style="background-image:url('../assets/cusco-vinicunca.jpg')"></div><div class="body"><div class="meta">4 jours · culture et montagne</div><h3>Cusco Cultural : Machu Picchu et Vinicunca</h3><p>Visite de la ville, Vallée Sacrée, Machu Picchu et Montagne aux 7 couleurs en quatre jours.</p><div class="foot"><b>US$ 595</b><span>→</span></div></div></a><a class="card" href="viaje-pandora.html"><div class="img" style="background-image:url('../assets/pandora-02.webp')"></div><div class="body"><div class="meta">Colombie · jungle</div><h3>Pandora : jungle et communauté</h3><p>Une immersion dans la jungle colombienne avec des guides locaux et un hébergement communautaire.</p><div class="foot"><b></b><span>→</span></div></div></a></div>
+<div class="center"><a class="btn line" href="viajes.html">Voir les 13 voyages →</a></div>
 </div></section>
 
 <section class="band peru"><div class="wrap peru-grid">
